@@ -9,15 +9,15 @@
     "development"
   ],
   "description": "Self-hosted WhatsApp API gateway with sessions, webhooks and a web dashboard.",
-  "tipi_version": 16,
-  "version": "0.36.0",
+  "tipi_version": 17,
+  "version": "0.37.0",
   "source": "https://github.com/rmyndharis/OpenWA",
   "exposable": true,
   "supported_architectures": [
     "amd64"
   ],
   "created_at": 1793902391000,
-  "updated_at": 1796733567052,
+  "updated_at": 1797009956739,
   "dynamic_config": true,
   "form_fields": [
     {
