@@ -9,15 +9,15 @@
     "media"
   ],
   "description": "Downloads movies, series and anime requested through Seerr, Sonarr and Radarr.",
-  "tipi_version": 5,
-  "version": "v1.5.3",
+  "tipi_version": 6,
+  "version": "v1.5.4",
   "source": "https://github.com/AstraeLabs/VibraVid",
   "exposable": true,
   "supported_architectures": [
     "amd64"
   ],
   "created_at": 1793902391000,
-  "updated_at": 1797175081565,
+  "updated_at": 1797840699067,
   "dynamic_config": true,
   "form_fields": []
 }
